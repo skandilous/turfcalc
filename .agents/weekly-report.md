@@ -166,3 +166,60 @@ Melbourne prices, cost to returf. Engineer (Thu): rebase #4 after #3 if needed; 
    Then app.openseo.so → TurfCalculator AU → Search performance → connect that property (free; gives agents real queries).
    `site:` still returns nothing, 3 weeks running.
 3. Confirm in `questions.md` that Netlify production deploys from `main` (one line after the `→`).
+
+## Week of 2026-12-07
+
+### Rankings / indexation
+Method: web search per query (not AU-localised; positions indicative). Keyword volumes, difficulty, positions: **not available**
+(Open SEO connected, **0 credits**; Search Console still not linked — Open SEO reports `not_connected`). Backlinks: **not available**;
+Ahrefs free Domain Rating: **turfcalculator.com.au DR 0** (myhometurf.com.au 49, lawnsolutionsaustralia.com.au 59 — unchanged).
+Live-site check: **not available** (sandbox proxy still refuses turfcalculator.com.au). A branded search for
+"turfcalculator.com.au turf calculator" also returns no TurfCalc page.
+
+| Query | TurfCalc | Top 3 seen | vs last week |
+|---|---|---|---|
+| site:turfcalculator.com.au | **not found** (other sites only) | — | same (week 4) |
+| turf calculator australia | not found | australianlandscapesupplies.com.au, lawnsolutionsaustralia.com.au (×2) | same |
+| how much turf do i need australia | not found | bunnings.com.au, yellowpages.com.au, lawnsolutionsaustralia.com.au | same |
+| turf prices australia per m² 2026 | not found | yellowpages.com.au (2026 guide), premiergrass.com.au, nuway.com.au 2026 price PDF | same |
+| turf prices sydney | not found | horticulture.com.au PDF, myhometurf.com.au (×2) | same (myhometurf up) |
+| turf prices brisbane per m² | not found | nuway.com.au PDF, whatsthedamage.com.au, nuway.com.au PDF | same |
+| turf prices melbourne per m² | not found | asterbank.pages.dev, horticulture.com.au PDF, yellowpages.com.au | same |
+| how to lay turf australia | not found | airtasker.com, lawnsolutionsaustralia.com.au, airtasker.com | same |
+| how to measure lawn for turf australia | not found | lawnsolutionsaustralia.com.au (×3) | same |
+| buffalo vs kikuyu / turf types australia | not found | domain.com.au, myhometurf.com.au, canstarblue.com.au | same |
+| how many m² in a pallet of turf australia | not found | localsearch.com.au (×2), lawnsolutionsaustralia.com.au | same |
+| how long before you can walk on new turf australia | not found | aol.com, myjobquote.co.uk, mybuilder.com (no AU page in top 3) | same |
+| best time to lay turf australia | not found | trade.bunnings.com.au, myhometurf.com.au, a Google Business page | same |
+| cost to returf a backyard australia | not found | oneflare.com.au (×2), thequoteyard.com.au | same |
+
+### GEO (AI-answer style questions)
+Asked: turf cost per m² incl. laying · how much extra turf to order for wastage · when to first mow new buffalo turf ·
+is December a good time to lay turf in Melbourne/Sydney · best free online turf calculator for Australian lawns. TurfCalc surfaced in **none**.
+Sources that surface: Yellow Pages 2026 guide, Oneflare, Localsearch, Lawn Solutions, myhometurf; first-mow → mowrator, Yates, Lawn Solutions,
+**Qld Government waterwise page**, WA agriculture dept, plus UK sites; wastage → **entirely UK/US** (rolawn, Travis Perkins, B&Q, onlineturf,
+turfonline, Mississippi State extension) + grassdelivery.pages.dev; December laying → myhometurf summer posts, Bunnings Trade, Lawn Solutions,
+lawnbyseason.com city pages; free calculator → a cloudfront-hosted calculator page, Lawn Solutions, ilovefreesoftware/listoffreeware listicles,
+Yates, Garden Superstore.
+Gaps (unchanged): dated 2026 price tables; city pages beyond Sydney; supplier/government-sourced numbers; **an AU wastage % answer** (no AU page
+owns it — high-value for the pallet guide); AU summer-laying aftercare timeline; a cost (not just area) calculator.
+
+### Shipped last week
+No pages. Writer (2026-12-01) blocked by PR #3 (week 4); editor (2026-12-02) had nothing to review; engineer opened **PR #5**
+(WebApplication JSON-LD on both calculators) and re-checked #2; outreach wrote 1 Gmail draft (11 prospects, 0 replies, 4 older drafts unsent).
+Open PRs, all mergeable/clean today: **#2** (since 2026-08-04), **#3** (since 2026-11-15), **#4** (since 2026-11-26), **#5** (since 2026-12-03).
+No merged pages to check.
+
+### Next
+Writer (Tue): **turf prices brisbane** (NuWay 2026 SEQ price lists, 2+ yards) + refresh **/turf-prices-australia** (dated, per-variety
+table, FAQ). Then pallet m² (+ AU wastage %), walk-on-new-turf (lead with summer laying), best time to lay, Melbourne prices, cost to returf.
+Engineer (Thu): holding until #4/#5 land; queued: turf cost estimator, pallets + wastage in the calculator result, Related guides/Breadcrumbs.
+Full queue: `.agents/content-plan.md` on `agents/setup`.
+
+### Only Skandi can do
+1. **Merge PRs #2 → #3 → #4 → #5** — github.com/skandilous/turfcalc → Pull requests → open each → "Merge pull request" → Confirm.
+   Four weeks of writing are blocked on #3, and the engineer has paused new PRs until #4/#5 land. All four are conflict-free today.
+2. **Get the site indexed** — search.google.com/search-console → Add property → Domain → `turfcalculator.com.au` → add the DNS TXT record
+   → Verify → Sitemaps → submit `https://turfcalculator.com.au/sitemap.xml` → URL inspection → "Request indexing" for `/`. Then
+   app.openseo.so → TurfCalculator AU → Search performance → connect that property (free). Even a branded search finds nothing, week 4.
+3. Confirm in `questions.md` that Netlify production deploys from `main` (one line after the `→`).
