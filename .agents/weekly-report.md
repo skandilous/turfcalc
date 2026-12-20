@@ -282,3 +282,64 @@ Full queue: `.agents/content-plan.md` on `agents/setup`.
    → Verify → Sitemaps → submit `https://turfcalculator.com.au/sitemap.xml` → URL inspection → "Request indexing" for `/`. Then
    app.openseo.so → TurfCalculator AU → Search performance → connect that property (free). `site:` still returns nothing, week 5.
 3. Confirm in `questions.md` that Netlify production deploys from `main` (one line after the `→`).
+
+## Week of 2026-12-21
+
+### Rankings / indexation
+Method: web search per query (not AU-localised; positions indicative). Keyword volumes, difficulty, positions: **not available**
+(Open SEO connected, **0 credits**; Search Console still not linked — Open SEO reports `not_connected`). Backlinks: **not available**;
+Ahrefs free Domain Rating: **turfcalculator.com.au DR 0** (myhometurf.com.au 49, lawnsolutionsaustralia.com.au 59 — unchanged).
+Live-site check: **not available** (sandbox proxy still refuses turfcalculator.com.au, HTTP 403).
+
+| Query | TurfCalc | Top 3 seen | vs last week |
+|---|---|---|---|
+| site:turfcalculator.com.au | **not found** (other sites only) | — | same (week 6) |
+| turf calculator australia | not found | australianlandscapesupplies.com.au, lawnsolutionsaustralia.com.au (×2) | same (whatsthedamage.com.au landscaping calculator now in results) |
+| how much turf do i need australia | not found | bunnings.com.au, yellowpages.com.au, lawnsolutionsaustralia.com.au | same |
+| turf prices australia per m² 2026 | not found | yellowpages.com.au (2026 guide), premiergrass.com.au, nuway.com.au 2026 price PDF | same |
+| turf prices sydney | not found | horticulture.com.au PDF, myhometurf.com.au (×2) | same |
+| turf prices brisbane per m² | not found | nuway.com.au PDF, whatsthedamage.com.au, nuway.com.au PDF | same |
+| turf prices melbourne per m² | not found | asterbank.pages.dev, horticulture.com.au PDF, yellowpages.com.au | same |
+| how to lay turf australia | not found | airtasker.com, lawnsolutionsaustralia.com.au (×2) | same |
+| how to measure lawn for turf australia | not found | lawnsolutionsaustralia.com.au (×3) | same |
+| buffalo vs kikuyu / turf types australia | not found | domain.com.au, canstarblue.com.au, myhometurf.com.au | same |
+| how many m² in a pallet of turf australia | not found | localsearch.com.au (×2), lawnsolutionsaustralia.com.au | same |
+| how long before you can walk on new turf australia | not found | aol.com, myjobquote.co.uk, mybuilder.com (no AU page in top 3) | same |
+| best time to lay turf australia | not found | trade.bunnings.com.au, myhometurf.com.au, a Google Business page | same |
+| cost to returf a backyard australia | not found | oneflare.com.au (×2), thequoteyard.com.au | same |
+| how much soil under turf australia | not found | bunnings.com.au, whatsthedamage.com.au calculator, workshop.bunnings.com.au | same |
+| turf cost calculator australia | not found | horticulture.com.au report, yellowpages.com.au, horticulture.com.au | new check |
+
+### GEO (AI-answer style questions)
+Asked: turf cost per m² incl. laying · how much extra turf to order for wastage · when to first mow buffalo laid in summer ·
+how often to water new turf in a heatwave (Sydney/Brisbane) · best free online turf calculator for Australian lawns. TurfCalc surfaced in **none**.
+Sources that surface: cost → Yellow Pages 2026 guide, Oneflare, Localsearch, Lawn Solutions; wastage → **still UK** (onlineturf, rolawn,
+notcutts, turfonline) + grassdelivery.pages.dev and one Yellow Pages page; first mow → mowrator AU, Lawn Solutions summer page, Yates, myhometurf,
+then UK (homebuilding, homesandgardens, idealhome); heatwave watering (new) → lawn.com.au, **Yates "turf maintenance the first six weeks"**,
+Tom's Guide (US) ×3, Lawn Solutions, Bunnings, a NSW council water page, Nylex; free calculator → cloudfront calculator page, Lawn Solutions,
+ilovefreesoftware/listoffreeware listicles, myhometurf, a pages.dev landscaper tool.
+Gaps (unchanged): dated 2026 price tables; city pages beyond Sydney; supplier/government-sourced numbers; **an AU wastage % answer**;
+**an AU summer aftercare timeline incl. heatwave watering**; a cost (not just area) calculator — whatsthedamage.com.au's landscaping
+calculator is now showing for turf-calculator queries.
+
+### Shipped last week
+No pages. Writer (2026-12-15) blocked by PR #3 (week 6); editor (2026-12-16) nothing to review; engineer (2026-12-17) held new PRs (week 2 of
+hold), re-tested the #2→#5 stack (only the known sitemap overlap) and commented on #2; outreach (2026-12-18) 0 drafts — Gmail connector
+disconnected, so replies/draft backlog couldn't be read. Open PRs: **#2** (since 2026-08-04, clean), **#3** (since 2026-11-15, GitHub says
+"unknown", merges cleanly into main when tested locally), **#4** (clean), **#5** (clean). No merged pages to check.
+
+### Next
+Writer (Tue): **queue change — "how long before you can walk on new turf (australia)" is now #1** (summer window closes in February; top 3 is
+all non-AU; add a heatwave-watering section), then **turf prices brisbane**, then pallet m² (+ AU wastage %), best time to lay, Melbourne prices,
+cost to returf. Refresh: **/turf-prices-australia** (dated, per-variety table, FAQ). Engineer (Thu): holding until #4/#5 land; queued: turf cost
+estimator, pallets + wastage in the calculator result, Related guides/Breadcrumbs. Full queue: `.agents/content-plan.md` on `agents/setup`.
+
+### Only Skandi can do
+1. **Merge PRs #2 → #3 → #4 → #5** — github.com/skandilous/turfcalc → Pull requests → open each → "Merge pull request" → Confirm.
+   Six weeks of writing are blocked on #3. If you only have a minute, merge **#3** alone — that unblocks the writer. If #4 then shows a sitemap
+   conflict, leave it; the engineer rebases it Thursday.
+2. **Get the site indexed** — search.google.com/search-console → Add property → Domain → `turfcalculator.com.au` → add the DNS TXT record
+   → Verify → Sitemaps → submit `https://turfcalculator.com.au/sitemap.xml` → URL inspection → "Request indexing" for `/`. Then
+   app.openseo.so → TurfCalculator AU → Search performance → connect that property (free). `site:` still returns nothing, week 6.
+3. **Reconnect Gmail** in Claude (Settings → Connectors) so Friday's outreach agent can read replies and its draft backlog; and confirm in
+   `questions.md` that Netlify production deploys from `main` (one line after the `→`).
