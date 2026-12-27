@@ -2,8 +2,7 @@
 
 Newest week at the bottom. Last 8 weeks kept in full; older weeks rolled into one line each.
 
-> Note: while PR #3 is unmerged, the content plan, log and questions files live on the `agents/setup` branch
-> (committing them to `main` now would conflict with PR #3). This report is on `main`.
+> Note: PR #3 was merged 2026-12-22; since then all `.agents/` files (plan, log, questions, this report) live on `main`.
 
 ## Week of 2026-11-16
 
@@ -343,3 +342,64 @@ estimator, pallets + wastage in the calculator result, Related guides/Breadcrumb
    app.openseo.so → TurfCalculator AU → Search performance → connect that property (free). `site:` still returns nothing, week 6.
 3. **Reconnect Gmail** in Claude (Settings → Connectors) so Friday's outreach agent can read replies and its draft backlog; and confirm in
    `questions.md` that Netlify production deploys from `main` (one line after the `→`).
+
+## Week of 2026-12-28
+
+### Rankings / indexation
+Method: web search per query (not AU-localised; positions indicative). Keyword volumes, difficulty, positions: **not available**
+(Open SEO connected, **0 credits**; Search Console and Google Analytics not linked in Open SEO). Backlinks: **not available**;
+Ahrefs free Domain Rating: **turfcalculator.com.au DR 0** (myhometurf.com.au 49, lawnsolutionsaustralia.com.au 59 — unchanged).
+Live-site check: **not available** (web fetch of turfcalculator.com.au was not permitted this run).
+
+| Query | TurfCalc | Top 3 seen | vs last week |
+|---|---|---|---|
+| site:turfcalculator.com.au | **not found** (other sites only) | — | same (week 7) |
+| turf calculator australia | not found | australianlandscapesupplies.com.au, lawnsolutionsaustralia.com.au (×2) | same |
+| how much turf do i need australia | not found | bunnings.com.au, yellowpages.com.au, lawnsolutionsaustralia.com.au | same |
+| turf prices australia per m² 2026 | not found | yellowpages.com.au (2026 guide), **bhumicalculator.com** (calculator page), premiergrass.com.au | bhumicalculator new at #2 |
+| turf prices sydney | not found | horticulture.com.au PDF, myhometurf.com.au, oneflare.com.au | same |
+| turf prices brisbane per m² | not found | nuway.com.au PDF, whatsthedamage.com.au, nuway.com.au PDF | same |
+| turf prices melbourne per m² | not found | asterbank.pages.dev, horticulture.com.au PDF, yellowpages.com.au | same |
+| how to lay turf australia | not found | airtasker.com, lawnsolutionsaustralia.com.au (×2) | same |
+| how to measure lawn for turf australia | not found | lawnsolutionsaustralia.com.au (×3) | same |
+| buffalo vs kikuyu / turf types australia | not found | domain.com.au, canstarblue.com.au, myhometurf.com.au | same |
+| how many m² in a pallet of turf australia | not found | localsearch.com.au (×2), lawnsolutionsaustralia.com.au | same |
+| how long before you can walk on new turf australia | not found | aol.com, myjobquote.co.uk, mybuilder.com (no AU page in top 3) | same |
+| best time to lay turf australia | not found | trade.bunnings.com.au, myhometurf.com.au, a Google Business page | same |
+| cost to returf a backyard australia | not found | oneflare.com.au (×2 mirrors), thequoteyard.com.au | same |
+| how much soil under turf australia | not found | bunnings.com.au, whatsthedamage.com.au calculator, workshop.bunnings.com.au | same |
+| turf cost calculator australia | not found | horticulture.com.au report (×2), yellowpages.com.au | same |
+| soil mulch gravel calculator australia | not found | nestpath.com.au, whatsthedamage.com.au, calcforlife.com | new check |
+
+### GEO (AI-answer style questions)
+Asked: turf cost per m² incl. laying · how much extra turf to order for wastage · when to first mow buffalo laid in summer ·
+how often to water new turf in a heatwave (Sydney/Brisbane) · best free online turf calculator for Australian lawns. TurfCalc surfaced in **none**.
+Sources that surface: cost → Yellow Pages 2026 guide, Localsearch, Oneflare, Lawn Solutions, MidCoast council fact sheet; wastage → **still UK**
+(onlineturf, rolawn, turfonline, notcutts) + grassdelivery.pages.dev, one Yellow Pages page, hgsportsturf; first mow → mowrator AU, Lawn Solutions
+summer page, Yates, myhometurf, WA agriculture dept; heatwave watering → lawn.com.au, Tom's Guide (US) ×3, **Bunnings "beat the heat"** (new),
+Yates first-six-weeks, Lawn Solutions heat-stress page, Nylex; free calculator → cloudfront calculator page, ilovefreesoftware/listoffreeware
+listicles, Lawn Solutions, myhometurf, Yates, Garden Superstore, a pages.dev landscaper tool.
+Gaps (unchanged): dated 2026 price tables; city pages beyond Sydney; supplier/government-sourced numbers; **an AU wastage % answer**;
+**an AU summer aftercare timeline incl. heatwave watering**; a cost (not just area) calculator — now two calculator pages (whatsthedamage,
+bhumicalculator) rank for cost queries.
+
+### Shipped last week
+**PR #3 merged 2026-12-22** (agents rulebook, `guides/` section, post template) — the 6-week writer blocker is gone. No guide yet: the writer's
+2026-12-22 run had already logged "blocked" before the merge, and the editor (2026-12-23) had nothing to review. Engineer (2026-12-24) held new PRs
+(week 3 of hold), resolved #4's sitemap conflict caused by #3, re-tested #2→#4→#5. Outreach (2026-12-25) 0 drafts — Gmail connector disconnected.
+Open PRs: **#2** (since 2026-08-04, clean), **#4** (clean), **#5** (clean). No merged guides to check live. `llms.txt` is still not on main (it's in #2).
+
+### Next
+Writer (Tue 29 Dec): **how long before you can walk on new turf (australia)** — first guide, summer-laying lead + heatwave-watering H2; refresh
+**/turf-prices-australia** (dated, per-variety table, FAQ). Skip the llms.txt step until #2 lands. Queue after: Brisbane prices, pallet m² (+ AU
+wastage %), best time to lay, Melbourne prices, cost to returf. Engineer (Thu): on hold until #4/#5 land; first item after that is Related guides +
+BreadcrumbList (now unblocked by #3), then pallets/wastage in the calculator result and the turf cost estimator.
+
+### Only Skandi can do
+1. **Merge PRs #2 → #4 → #5** — github.com/skandilous/turfcalc → Pull requests → open each → "Merge pull request" → Confirm. All three are clean
+   today. #2 brings `llms.txt` (the writer's publish step needs it); #4/#5 lift the engineer's 3-week hold.
+2. **Get the site indexed** — search.google.com/search-console → Add property → Domain → `turfcalculator.com.au` → add the DNS TXT record → Verify
+   → Sitemaps → submit `https://turfcalculator.com.au/sitemap.xml` → URL inspection → "Request indexing" for `/`. Then app.openseo.so →
+   TurfCalculator AU → Search performance → connect that property (free). `site:` still returns nothing, week 7 — new guides won't rank until this is done.
+3. **Reconnect Gmail** in Claude (Settings → Connectors) for Friday's outreach agent; and confirm in `questions.md` that Netlify production deploys
+   from `main` (one line after the `→`).
