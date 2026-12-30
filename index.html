@@ -33,6 +33,12 @@
      ============================================================ -->
 
 <script type="application/ld+json">
+{"@context":"https://schema.org","@graph":[
+  {"@type":"Organization","@id":"https://turfcalculator.com.au/#organization","name":"TurfCalc.au","url":"https://turfcalculator.com.au/","logo":"https://turfcalculator.com.au/favicon-512.png","description":"Free, independent turf, soil, mulch and gravel calculators and lawn guides for Australian homeowners and tradespeople."},
+  {"@type":"WebSite","@id":"https://turfcalculator.com.au/#website","url":"https://turfcalculator.com.au/","name":"TurfCalc.au","publisher":{"@id":"https://turfcalculator.com.au/#organization"}}
+]}
+</script>
+<script type="application/ld+json">
 {
   "@context": "https://schema.org",
   "@type": "FAQPage",
@@ -41,6 +47,25 @@
     {"@type":"Question","name":"How is turf sold in Australia?","acceptedAnswer":{"@type":"Answer","text":"Turf is sold by the square metre (m²) and usually delivered on pallets. Pallet coverage varies by supplier and turf type, commonly around 40–75 m² per pallet."}},
     {"@type":"Question","name":"How much extra turf should I order for wastage?","acceptedAnswer":{"@type":"Answer","text":"Allow about 5% for a simple rectangular lawn and up to 10% for yards with curves, garden beds or lots of cuts around paths and trees."}}
   ]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebApplication",
+  "@id": "https://turfcalculator.com.au/#calculator",
+  "name": "TurfCalc.au Turf Calculator",
+  "url": "https://turfcalculator.com.au/",
+  "description": "Free turf calculator for Australian lawns: add rectangle, circle and triangle sections in metres, add a wastage percentage, and get the square metres of turf, approximate pallets and an estimated cost.",
+  "applicationCategory": "HomeApplication",
+  "operatingSystem": "Any",
+  "browserRequirements": "Requires JavaScript",
+  "inLanguage": "en-AU",
+  "isAccessibleForFree": true,
+  "areaServed": {"@type": "Country", "name": "Australia"},
+  "featureList": ["Rectangle, circle and triangle lawn sections", "Wastage percentage", "Total turf in m²", "Approximate pallets", "Estimated cost from your price per m²"],
+  "offers": {"@type": "Offer", "price": "0", "priceCurrency": "AUD"},
+  "publisher": {"@type": "Organization", "@id": "https://turfcalculator.com.au/#organization", "name": "TurfCalc.au", "url": "https://turfcalculator.com.au/"}
 }
 </script>
 </head>
