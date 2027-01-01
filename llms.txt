@@ -13,9 +13,10 @@ TurfCalc.au helps Australians work out exactly how much turf, soil, mulch or gra
 
 - [How much turf do I need?](https://turfcalculator.com.au/how-much-turf-do-i-need): The formula and worked examples for rectangles, L-shapes, circles and triangles.
 - [How to measure your lawn](https://turfcalculator.com.au/how-to-measure-your-lawn): Step-by-step measuring methods, including slopes and a no-tape pacing trick.
-- [Turf prices in Australia](https://turfcalculator.com.au/turf-prices-australia): Indicative cost per m² by variety, plus delivery, soil and laying costs.
+- [Turf prices in Australia](https://turfcalculator.com.au/turf-prices-australia): Sourced cost per m² by variety (as of December 2026), plus delivery, soil and laying costs.
 - [Turf prices in Sydney](https://turfcalculator.com.au/turf-prices-sydney): Sydney-specific indicative pricing by variety.
 - [How to lay turf](https://turfcalculator.com.au/how-to-lay-turf): Ground prep, laying, watering-in and aftercare.
+- [How long before you can walk on new turf?](https://turfcalculator.com.au/guides/how-long-before-you-can-walk-on-new-turf): Week-by-week walking, watering, first mow and feeding for a new lawn, including summer heat.
 - [Turf types in Australia](https://turfcalculator.com.au/turf-types-australia): Comparing buffalo, kikuyu, couch and zoysia on shade, wear and maintenance.
 
 ## About
